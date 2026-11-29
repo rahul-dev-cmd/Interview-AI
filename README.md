@@ -30,7 +30,7 @@ InterviewAI helps software engineers and students **practice technical interview
 
 ### Prerequisites
 - Node.js 18+
-- Python 3.10+
+- Python 3.11+
 - An [OpenRouter](https://openrouter.ai/) API key (free to create)
 
 ---
